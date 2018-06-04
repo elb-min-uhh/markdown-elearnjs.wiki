@@ -1,0 +1,129 @@
+# Conversion
+
+To convert some markdown code to Html you can simply use
+
+```js
+var htmlConverter = new MarkdownElearnJS.HtmlConverter();
+
+htmlConverter.toHtml(markdown).then((html) => {
+    console.log(html);
+}, err => console.error(err));
+```
+
+Or for Pdf conversion
+
+```js
+var pdfConverter = new MarkdownElearnJS.PdfConverter();
+
+// save as file
+pdfConverter.toFile(markdown, filePath, rootPath).then((html) => {
+    console.log(html);
+}, err => console.error(err));
+
+// get a stream
+pdfConverter.toStream(markdown, rootPath).then((html) => {
+    console.log(html);
+}, err => console.error(err));
+
+//get a buffer
+pdfConverter.toBuffer(markdown, rootPath).then((html) => {
+    console.log(html);
+}, err => console.error(err));
+
+// only the html if you want to use your own render framework
+pdfConverter.toPdfHtml(markdown).then((html) => {
+    console.log(html);
+}, err => console.error(err));
+```
+
+## Converter Settings
+
+When creating a `HtmlConverter` or `PdfConverter` you can set some settings.
+These settings are meant to be rather constant and thus you do not have to
+set them in each conversion.
+
+There are general settings, which can be set for both converters, and 
+converter specific settings.
+
+To set these options use
+
+```js
+var htmlConverter = new MarkdownElearnJS.HtmlConverter(options);
+// or
+var htmlConverter = new MarkdownElearnJS.HtmlConverter();
+htmlConverter.setOptions(options);
+htmlConverter.setOption('headingDepth', 2);
+```
+
+or
+
+```js
+var pdfConverter = new MarkdownElearnJS.PdfConverter(options);
+// or
+var pdfConverter = new MarkdownElearnJS.PdfConverter();
+pdfConverter.setOptions(options);
+pdfConverter.setOption('headingDepth', 2);
+```
+
+### General Converter Settings
+
+These are the default settings:
+
+```js
+var options = {
+    'newSectionOnHeading': true,
+    'headingDepth': 3,
+    'useSubSections': true,
+    'subSectionLevel': 3,
+    'subsubSectionLevel': 4
+};
+```
+
+* __newSectionOnHeading__ (boolean): Whether the create `<section>` elements on 
+specific headings or not.
+* __headingDepth__ (integer): The last heading level to add a `<section>` to. (1-6)
+* __useSubSections__ (boolean): If sub- and subsubsections are created at a specific 
+heading level (subSectionLevel, subsubSectionLevel) 
+* __subSectionLevel__ (integer): Level from which on created sections are subsections.
+* __subsubSectionLevel__ (integer): Level from which on created sections are subsubsections.
+
+For more information on `elearn.js` sections check the 
+[atom-elearnjs wiki](https://github.com/elb-min-uhh/atom-elearnjs/wiki/Syntax-Extensions#sections).
+
+### PDF Converter Settings
+
+The PDF settings are an addition to the _general converter settings_. You can combine these 
+options in one object. The pdf specific option defaults are:
+
+```js
+var options = {
+    'newPageOnSection': true,
+    'contentZoom': 1,
+    'customHeader': "",
+    'headerHeight': "0",
+    'customFooter': "...", // this code is too long to be displayed here
+    'footerHeight': "17mm",
+    'customStyleFile': undefined
+};
+```
+
+* __newPageOnSection__ (boolean): Whether to insert a page break before every section or not.
+* __contentZoom__ (float): Zoom factor for the HTML rendering. (e.g. 1.5 will display everything 
+50% larger, if possible)
+* __customHeader__/__customFooter__ (string): 
+    * Each can be set to html based on https://github.com/marcbachmann/node-html-pdf#footers-and-headers
+    * Make sure to only use `id="pageHeader"` in the header field and
+        `id="pageFooter"` in the footer field
+    * Both will be added without any changes to the HTML before rendering
+    * You can change the style by adding a `style` attribute
+    * You can add special footers (e.g. `id="pageFooter-first"`) by just writing
+        all elements one after another
+* __headerHeight__/__footerHeight__ (string):
+    * Changes internal settings of header and footer height
+    * Check https://github.com/marcbachmann/node-html-pdf#options for more
+        information on supported values
+* __customStyleFile__ (string):
+    * You can insert an absolute path to add an additional CSS file
+    * This file can overwrite elearn.js specific styles for the PDF Output
+
+## Conversion Options

@@ -127,3 +127,55 @@ var options = {
     * This file can overwrite elearn.js specific styles for the PDF Output
 
 ## Conversion Options
+
+Conversion options can be given to every conversion function: 
+
+```js
+htmlConverter.toHtml(markdown, options);
+pdfConverter.toPdfHtml(markdown, options);
+pdfConverter.toFile(markdown, file, rootPath, options, forceOverwrite);
+pdfConverter.toStream(markdown, rootPath, options, forceOverwrite);
+pdfConverter.toBuffer(markdown, rootPath, options, forceOverwrite);
+```
+
+These options tend to be different for every file converted, which is why they have 
+to be given as parameter for every conversion.
+
+### General Options
+
+The general options include following values
+
+```js
+var options = {
+    bodyOnly: false,
+    language: "en",
+    automaticExtensionDetection: false,
+    includeQuiz: false,
+    includeElearnVideo: false,
+    includeClickImage: false,
+    includeTimeSlider: false
+};
+```
+
+* __bodyOnly__ (boolean): Will return only the basic conversion of the markdown file. 
+There is no correct `<html>` or `<body>` surrounding it. Should not be used for actual saving. 
+Might be useful if you want to scan the output for extensions 
+(`MarkdownElearnJS.ExtensionManager.scanForQuiz(html)`, ...)
+* __language__ (string) ["en", "de"]: Will include the `elearn.js` language selection in the 
+`<head>` of the Html.
+* __automaticExtensionDetection__ (bool): Whether to automatically scan for extensions or not. 
+Might be overwritten by explicit `includeXY` below.
+* __includeQuiz__/__includeElearnVideo__/__includeClickImage__/__includeTimeSlider__ (boolean): 
+Whether to include the specific extension or not.
+
+### PDF Conversion Options
+
+For the functions `toFile`, `toStream` and `toBuffer` you can additionally set a value for `renderDelay`.
+
+```js
+var options = {
+    renderDelay = 1000, // in ms
+};
+```
+
+For more information on why to use a render delay check the [atom-elearnjs wiki](https://github.com/elb-min-uhh/atom-elearnjs/wiki/Settings#pdf) for _Delay of HTML rendering_.

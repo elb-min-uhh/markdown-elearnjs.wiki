@@ -5,10 +5,12 @@ To convert some markdown code to Html you can simply use
 ```js
 var htmlConverter = new MarkdownElearnJS.HtmlConverter();
 
+// save as file
 htmlConverter.toFile(markdown, filePath, rootPath).then((filename) => {
     console.log(filename);
 }, err => console.error(err));
 
+// only the html if you want to save it yourself
 htmlConverter.toHtml(markdown).then((html) => {
     console.log(html);
 }, err => console.error(err));

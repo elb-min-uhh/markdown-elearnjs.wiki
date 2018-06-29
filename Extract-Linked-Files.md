@@ -3,6 +3,18 @@
 If you want to extract all files linked in the converted markdown code, use
 
 ```js
+htmlConverter.toFile(markdown, filePath, rootPath, {
+        exportLinkedFiles: true
+    }).then((filename) => {
+    console.log(filename);
+}, err => console.error(err));
+```
+
+For more information on the export options when using `htmlConverter.toFile` check the [Conversion](Conversion) wiki page.
+
+If you want to extract the files manually, use
+
+```js
 var fileExtractorObject = MarkdownElearnJS.FileExtractor.replaceAllLinks(html);
 // update the converted html to include the new relative paths
 html = fileExtractorObject.html;

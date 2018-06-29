@@ -32,6 +32,7 @@ var extensionObject = {
 ## Example Usage
 ```js
 const MarkdownElearnJS = require('markdown-elearnjs');
+
 var extensions = MarkdownElearnJS.ExtensionManager.scanHtmlForAll(html);
 console.log(extensions); // { includeQuiz: true, 
                          //   includeElearnVideo: true

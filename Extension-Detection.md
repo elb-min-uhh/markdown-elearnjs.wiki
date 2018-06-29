@@ -31,7 +31,8 @@ var extensionObject = {
 
 ## Example Usage
 ```js
-var extensions = scanHtmlForAll(html);
+const MarkdownElearnJS = require('markdown-elearnjs');
+var extensions = MarkdownElearnJS.ExtensionManager.scanHtmlForAll(html);
 console.log(extensions); // { includeQuiz: true, 
                          //   includeElearnVideo: true
                          //   includeClickImage: false
@@ -42,7 +43,8 @@ or
 
 
 ```js
-var extensions = scanMarkdownForAll(markdown).then((extensions) => {
+var extensions = MarkdownElearnJS.ExtensionManager.scanMarkdownForAll(markdown)
+    .then((extensions) => {
     console.log(extensions); // { includeQuiz: true, 
                              //   includeElearnVideo: true
                              //   includeClickImage: false

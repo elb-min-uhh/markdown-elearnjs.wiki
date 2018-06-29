@@ -5,6 +5,10 @@ To convert some markdown code to Html you can simply use
 ```js
 var htmlConverter = new MarkdownElearnJS.HtmlConverter();
 
+htmlConverter.toFile(markdown, filePath, rootPath).then((filename) => {
+    console.log(filename);
+}, err => console.error(err));
+
 htmlConverter.toHtml(markdown).then((html) => {
     console.log(html);
 }, err => console.error(err));
@@ -16,25 +20,57 @@ Or for Pdf conversion
 var pdfConverter = new MarkdownElearnJS.PdfConverter();
 
 // save as file
-pdfConverter.toFile(markdown, filePath, rootPath).then((html) => {
-    console.log(html);
+pdfConverter.toFile(markdown, filePath, rootPath).then((filename) => {
+    console.log(filename);
 }, err => console.error(err));
 
 // get a stream
-pdfConverter.toStream(markdown, rootPath).then((html) => {
-    console.log(html);
+pdfConverter.toStream(markdown, rootPath).then(() => {
+    console.log();
 }, err => console.error(err));
 
 //get a buffer
-pdfConverter.toBuffer(markdown, rootPath).then((html) => {
-    console.log(html);
+pdfConverter.toBuffer(markdown, rootPath).then(() => {
+    console.log();
 }, err => console.error(err));
 
 // only the html if you want to use your own render framework
-pdfConverter.toPdfHtml(markdown).then((html) => {
+pdfConverter.toHtml(markdown).then((html) => {
     console.log(html);
 }, err => console.error(err));
 ```
+
+## Interface
+
+Both the `HtmlConverter` and the `PdfConverter` support the following functions:
+
+```js
+toHtml(
+    markdown: string,            // the markdown code
+    options?: ConversionObject); // see Conversion Options
+toFile(
+    markdown: string,            // the markdown code
+    file: string,                // output file path e.g: "C:\\example\output.html"
+    rootPath: string,            //
+    options?: ConversionObject,  // see Conversion Options
+    forceOverwrite?: boolean);   // if true, existent file will be overwritten
+```
+
+Most of these parameters should be obvious.
+* __markdown__: the raw markdown code.
+* __options__: see [Conversion Options](#conversion-options).
+* __file__: the full output path including the file name and type.
+* __rootPath__: the path to the parent directory of the original markdown file.
+This is necessary for relatively linked files.
+* __forceOverwrite__: if set to true, the output file defined by `file` will
+be overwritten if existent.
+
+Parameters followed by a `?` are optional and will be replaced by default values if not given.
+
+### PDF Converter Interface
+
+The PDF converter supports two additional functions `toStream` and `toBuffer`. 
+Excluding the `file` parameter, the interface is equal to the `toFile`.
 
 ## Converter Settings
 

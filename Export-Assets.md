@@ -1,7 +1,19 @@
 # Export Assets
 
 If you want to export the [elearn.js](https://github.com/elb-min-uhh/elearn.js)
-assets, you can simply use
+assets, you can use
+
+```js
+htmlConverter.toFile(markdown, filePath, rootPath, {
+        exportAssets: true
+    }).then((filename) => {
+    console.log(filename);
+}, err => console.error(err));
+```
+
+For more information on the export options when using `htmlConverter.toFile` check the [Conversion](Conversion) wiki page.
+
+If you want to a export the assets manually, use
 
 ```js
 var path = `C://this/is/some/example/path/`;

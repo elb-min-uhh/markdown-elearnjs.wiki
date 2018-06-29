@@ -49,3 +49,7 @@ var extensions = scanMarkdownForAll(markdown).then((extensions) => {
                              //   includeTimeSlider: true }
 }, (err) => { console.error(err) });
 ```
+
+## Single Scans
+
+You can also scan for one extension at the time by using `scanForQuiz(html)`, `scanForVideo(html)`, `scanForClickImage(html)` and `scanForTimeSlider(html)`. All those functions return a `boolean`.

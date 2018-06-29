@@ -128,7 +128,7 @@ var options = {
 
 ## Conversion Options
 
-Conversion options can be given to every conversion function: 
+Conversion options can be used in every conversion function: 
 
 ```js
 htmlConverter.toHtml(markdown, options);
@@ -167,6 +167,23 @@ Might be useful if you want to scan the output for extensions
 Might be overwritten by explicit `includeXY` below.
 * __includeQuiz__/__includeElearnVideo__/__includeClickImage__/__includeTimeSlider__ (boolean): 
 Whether to include the specific extension or not.
+
+### HTML Conversion Options
+
+For the function `toFile` you can additionally overwrite the following default values
+
+```js
+var options = {
+    exportAssets: false,
+    exportLinkedFiles: false,
+};
+```
+
+By default `toFile` will only export the actual _.html_ file. 
+
+If you want to export the necessary _elearn.js_ assets set `exportAssets: true`. This way the basic assets and all included extensions will be exported to a `assets` folder next to the output file.
+
+When publishing a _.html_ file, you most likely would like to include your linked images. When exporting to a different folder, relative links will no longer work. Absolute links will not work when publishing either. Therefore you can set `exportLinkedFiles: true`. The markdown will then be converted and all linked files, no matter if linked with an absolute or relative path, will be extracted to the `assets` folder next to the output file. Detected files are images, videos, audio files, stylesheets and scripts, when used in corresponding html tags. So basically everything linked in a `img, source, script, link` after the html conversion.
 
 ### PDF Conversion Options
 

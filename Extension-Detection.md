@@ -11,7 +11,8 @@ scanHtmlForAll(html: string) : ExtensionObject;
 or
 
 ```js
-scanMarkdownForAll(markdown: string, markdownConverter?: MarkdownConverter) : Promise<ExtensionObject>;
+scanMarkdownForAll(markdown: string, 
+                   markdownConverter?: MarkdownConverter) : Promise<ExtensionObject>;
 ```
 As the names suggest, `scanHtmlForAll` will scan an Html string and `scanMarkdownForAll` will scan markdown code. Because the extension detection is only supported for Html, it is necessary to convert Markdown to Html before scanning. Therefore you can give your `markdownConverter` which can either be a `HtmlConverter` or a `PdfConverter`. If you do not do that, a default `HtmlConverter` will be used. This may change the result based on your used _Converter Settings_ but a different output is very unlikely.
 

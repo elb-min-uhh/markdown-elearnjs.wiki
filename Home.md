@@ -5,5 +5,6 @@ Also check out the repository's _README_.
 
 ## Usage and Explanations
 * [Conversion](Conversion)
+* [Extension Detection](Extension-Detection)
 * [Export Assets](Export-Assets)
 * [Extract Linked Files](Extract-Linked-Files)

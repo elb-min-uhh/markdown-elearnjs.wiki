@@ -141,7 +141,9 @@ var options = {
     'headerHeight': "0",
     'customFooter': "...", // this code is too long to be displayed here
     'footerHeight': "17mm",
-    'customStyleFile': undefined
+    'customStyleFile': undefined,
+    'chromePath': undefined,
+    'puppeteerOptions': undefined
 };
 ```
 

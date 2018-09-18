@@ -180,7 +180,7 @@ var options = {
 </div>
 ```
 
-This will create footers like `9/18/2018 - 7`.
+This will create headers or footers like `9/18/2018 - 7`.
 
 ## Conversion Options
 

@@ -149,20 +149,23 @@ var options = {
 * __contentZoom__ (float): Zoom factor for the HTML rendering. (e.g. 1.5 will display everything 
 50% larger, if possible)
 * __customHeader__/__customFooter__ (string): 
-    * Each can be set to html based on https://github.com/marcbachmann/node-html-pdf#footers-and-headers
-    * Make sure to only use `id="pageHeader"` in the header field and
-        `id="pageFooter"` in the footer field
-    * Both will be added without any changes to the HTML before rendering
+    * Each can be set to html based on `headerTemplate` and `footerTemplate` as described in https://pptr.dev/#?product=Puppeteer&version=v1.8.0&show=api-pagepdfoptions
     * You can change the style by adding a `style` attribute
-    * You can add special footers (e.g. `id="pageFooter-first"`) by just writing
-        all elements one after another
 * __headerHeight__/__footerHeight__ (string):
     * Changes internal settings of header and footer height
-    * Check https://github.com/marcbachmann/node-html-pdf#options for more
-        information on supported values
+    * You can use strings like `1.7cm` or `12px` with units `px, mm, cm, in`
+    * Do not use any spaces
 * __customStyleFile__ (string):
     * You can insert an absolute path to add an additional CSS file
     * This file can overwrite elearn.js specific styles for the PDF Output
+* __chromePath__ (string):
+    * You can insert an absolute path to the chrome executable
+    * This can be used if the bundled chrome does not work for some reason (e.g. on ARM architectures)
+    * Only use if you know what you're doing
+* __puppeteerOptions__:
+    * Customized launch options for puppeteer
+    * Recommended to be only used when necessary
+    * Check https://pptr.dev/#?product=Puppeteer&version=v1.8.0&show=api-puppeteerlaunchoptions
 
 ## Conversion Options
 

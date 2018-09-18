@@ -153,6 +153,7 @@ var options = {
 * __customHeader__/__customFooter__ (string): 
     * Each can be set to html based on `headerTemplate` and `footerTemplate` as described in https://pptr.dev/#?product=Puppeteer&version=v1.8.0&show=api-pagepdfoptions
     * You can change the style by adding a `style` attribute
+    * Example below
 * __headerHeight__/__footerHeight__ (string):
     * Changes internal settings of header and footer height
     * You can use strings like `1.7cm` or `12px` with units `px, mm, cm, in`
@@ -168,6 +169,18 @@ var options = {
     * Customized launch options for puppeteer
     * Recommended to be only used when necessary
     * Check https://pptr.dev/#?product=Puppeteer&version=v1.8.0&show=api-puppeteerlaunchoptions
+
+#### Examples
+
+##### customHeader / customFooter
+
+```html
+<div style="text-align: right; padding: 7mm; 10mm">
+  <span class="date"></span> - <span class="pageNumber"></span>
+</div>
+```
+
+This will create footers like `9/18/2018 - 7`.
 
 ## Conversion Options
 

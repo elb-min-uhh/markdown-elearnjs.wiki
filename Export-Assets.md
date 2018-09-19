@@ -13,7 +13,7 @@ htmlConverter.toFile(markdown, filePath, rootPath, {
 
 For more information on the export options when using `htmlConverter.toFile` check the [Conversion](Conversion) wiki page.
 
-If you want to a export the assets manually, use
+If you want to export the assets manually, use
 
 ```js
 var path = `C://this/is/some/example/path/`;

@@ -66,7 +66,7 @@ Parameters followed by a `?` are optional and will be replaced by default values
 
 ### PDF Converter Interface
 
-The PDF converter supports two additional functions `toStream` and `toBuffer`. 
+The PDF converter supports the additional function `toBuffer`. 
 Excluding the `file` parameter, the interface is equal to the `toFile`.
 
 ## Converter Settings
@@ -192,7 +192,6 @@ Conversion options can be used in every conversion function:
 htmlConverter.toHtml(markdown, options);
 pdfConverter.toPdfHtml(markdown, options);
 pdfConverter.toFile(markdown, file, rootPath, options, forceOverwrite);
-pdfConverter.toStream(markdown, rootPath, options, forceOverwrite);
 pdfConverter.toBuffer(markdown, rootPath, options, forceOverwrite);
 ```
 
@@ -245,7 +244,7 @@ When publishing a _.html_ file, you most likely would like to include your linke
 
 ### PDF Conversion Options
 
-For the functions `toFile`, `toStream` and `toBuffer` you can additionally set a value for `renderDelay`.
+For the functions `toFile` and `toBuffer` you can additionally set a value for `renderDelay`.
 
 ```js
 var options = {

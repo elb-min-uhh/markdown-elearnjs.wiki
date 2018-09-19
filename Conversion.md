@@ -26,11 +26,6 @@ pdfConverter.toFile(markdown, filePath, rootPath).then((filename) => {
     console.log(filename);
 }, err => console.error(err));
 
-// get a stream
-pdfConverter.toStream(markdown, rootPath).then(() => {
-    console.log();
-}, err => console.error(err));
-
 //get a buffer
 pdfConverter.toBuffer(markdown, rootPath).then(() => {
     console.log();

@@ -138,7 +138,8 @@ var options = {
     'footerHeight': "17mm",
     'customStyleFile': undefined,
     'chromePath': undefined,
-    'puppeteerOptions': undefined
+    'puppeteerOptions': undefined,
+    'keepChromeAlive': false
 };
 ```
 
@@ -164,6 +165,12 @@ var options = {
     * Customized launch options for puppeteer
     * Recommended to be only used when necessary
     * Check https://pptr.dev/#?product=Puppeteer&version=v1.8.0&show=api-puppeteerlaunchoptions
+* __keepChromeAlive__:
+    * If set to true, the chromium instance will kept running as long as possible
+    * Reduces PDF conversion time after the first startup
+    * Will automatically restart if launcher options change
+    * If set to `false` the running instance will be terminated
+         * Always set to false when done if you want to your programm to terminate correctly
 
 #### Examples
 

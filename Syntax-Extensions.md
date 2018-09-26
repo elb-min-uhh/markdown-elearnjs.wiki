@@ -109,7 +109,7 @@ to add meta information to the generated HTML-File.
                 });
             </script>
             <script type=\"text/javascript\"
-                src=\"https://cdn.mathjax.org/mathjax/latest/MathJax.js\"></script>"
+                src=\"https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js\"></script>"
     ---
 
 This will basically add `<meta>` elements to the HTML's Head.

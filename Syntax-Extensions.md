@@ -88,10 +88,11 @@ Example:
 
 ### Hidden Comments
 
-You can set an option to remove all comments from the output 
-(check the [Conversion](Conversion#general-options) Wiki). This can be handy
-if you only want to use comments for yourself while writing the document, but
-do not want anyone to see those in the result.
+Html comments are by default kept in the output. So whenever you write a comment
+it can still be found in the Html output. You can set an option to remove all
+comments from the output (check the [Conversion](Conversion#general-options) Wiki).
+This can be handy if you only want to use comments for yourself while writing 
+the document, but do not want anyone to see those in the result.
 
 There is also a syntax for always hidden comments. Those will be removed from 
 the output even if you deactivate comment removal.

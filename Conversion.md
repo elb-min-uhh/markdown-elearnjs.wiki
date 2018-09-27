@@ -207,6 +207,7 @@ var options = {
     bodyOnly: false,
     language: "en",
     automaticExtensionDetection: false,
+    removeComments: false,
     includeQuiz: false,
     includeElearnVideo: false,
     includeClickImage: false,
@@ -222,6 +223,7 @@ Might be useful if you want to scan the output for extensions
 `<head>` of the Html.
 * __automaticExtensionDetection__ (bool): Whether to automatically scan for extensions or not. 
 Might be overwritten by explicit `includeXY` below.
+* __removeComments__ (bool): Whether to automatically remove all Html comments (`<!-- ... -->`) in the output or not.
 * __includeQuiz__/__includeElearnVideo__/__includeClickImage__/__includeTimeSlider__ (boolean): 
 Whether to include the specific extension or not.
 

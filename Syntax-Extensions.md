@@ -86,6 +86,23 @@ Example:
 
     ## My section <!--desc Has a _description_ with <br /> line breaks.-->
 
+### Hidden Comments
+
+You can set an option to remove all comments from the output 
+(check the [Conversion](Conversion#general-options) Wiki). This can be handy
+if you only want to use comments for yourself while writing the document, but
+do not want anyone to see those in the result.
+
+There is also a syntax for always hidden comments. Those will be removed from 
+the output even if you deactivate comment removal.
+
+Just write your comment like the following example
+
+    <!--hide This is a hidden comment-->
+
+You need to start your comment with `<!--hide` followed by at least one space
+and finish it with `-->` to be removed in the conversion process.
+
 ### Meta Information
 
 The following block has to be added to the markdown file (preferably at the top)

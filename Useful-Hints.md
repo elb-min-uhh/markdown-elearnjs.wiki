@@ -109,10 +109,10 @@ You can also use the _CSS Stylesheet_ setting, described in
 use a specific file in every _.pdf_ file.
 
 If you want to overwrite specific styles you should check on
-https://github.com/elb-min-uhh/atom-elearnjs/tree/master/assets/elearnjs/assets/css
+https://github.com/elb-min-uhh/markdown-elearnjs/tree/master/assets/elearnjs/assets/css
 for the styles used in the HTML file (which is also used for the PDF export)
 and additionally on
-https://github.com/elb-min-uhh/atom-elearnjs/tree/master/assets/elearnjs/pdfAssets/css
+https://github.com/elb-min-uhh/markdown-elearnjs/tree/master/assets/elearnjs/pdfAssets/css
 for the overwriting styles only used for PDF exports.
 
 

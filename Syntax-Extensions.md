@@ -157,7 +157,8 @@ also use the alternative syntax:
     -->
 
 This way you are save to use this even when working with other converters. But
-you cannot use `-->` in the block and atom will not highlight the syntax.
+you cannot use `-->` in the block and the editor will most likely not highlight
+the syntax.
 
 It is recommended to not indent the attribute keys (e.g. "Title") in the meta
 block. This might lead to unwanted behavior, although it should be supported.

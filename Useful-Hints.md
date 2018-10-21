@@ -8,6 +8,15 @@ for _atom_ or the included preview of _Visual Studio Code_.
 MPP does not support _markdown-elearnjs_ specific syntax extensions but it is
 useful to get a basic preview of the code in real-time.
 
+### PDF does not display script output correctly
+
+When using additional scripts like `MathJax`, you might want to use a
+`renderDelay` for the pdf export. You can check the
+[Conversion Options](Conversion#pdf-conversion-options) for more information.
+If you use a conversion plugin, check it's Wiki for information on pdf settings
+or conversion options (the Plug-In settings are usually using values in seconds
+and not ms).
+
 ### Usage of backslashes `\`
 
 Wherever you want to use the char `\` in a markdown section you need to escape it.
@@ -15,14 +24,14 @@ The only exception is the usage of `\` in blocks which are not processed by
 this package but copied as they are. These blocks can be HTML or code blocks
 for example.
 
-Otherwise this means writing `\\` will display only one `\`. As the atom syntax
-highlighting implies it will otherwise be interpreted as escape for the
+Otherwise this means writing `\\` will display only one `\`. As the most common
+syntax highlighting implies, it will otherwise be interpreted as escape for the
 following character. Escaping means that you deactivate a characters
 functionality. This might be used for \_ as a char (as `\_`) to not activate its
 italic style function.
 
 If you want to use __MathJax__ for example and use functions like `\frac{1}{2}`,
-you need to write `\\frac{1}{2}` in the markdown file. Other elements like an 
+you need to write `\\frac{1}{2}` in the markdown file. Other elements like an
 underscore might create italic texts so also escape those like `x\_i = y\_i`.
 
 ### Usage of &lt; (lower than) and &gt; (greater than)
@@ -30,9 +39,9 @@ underscore might create italic texts so also escape those like `x\_i = y\_i`.
 Due to the conversion to a HTML file you should always write &lt; and &gt;
 as their HTML escaped versions. Otherwise it might be converted into incorrect
 HTML.
-To do so write `&lt;` for &lt; and `&gt;` for &gt;. Atom will automatically
-highlight the code. There might be more HTML specific escapes. If you encounter
-a problem with specific symbols, try to lookup possible escapes.
+To do so write `&lt;` for &lt; and `&gt;` for &gt;. The editor will most likely
+automatically highlight the code. There might be more HTML specific escapes.
+If you encounter a problem with specific symbols, try to lookup possible escapes.
 
 ### Use Markdown in HTML Elements
 
@@ -69,7 +78,7 @@ situations.
 
 Do not be irritated if the _fixes_ will display on GitHub in a different way.
 Markdown converters tend to have different outputs. This fixes are specifically
-for the _atom-elearnjs_ using _showdown.js_ for conversion.
+for the _markdown-elearnjs_ using _showdown.js_ for conversion.
 
 #### Unwanted Links
 

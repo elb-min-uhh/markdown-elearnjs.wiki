@@ -120,8 +120,8 @@ heading level (subSectionLevel, subsubSectionLevel)
 * __subSectionLevel__ (integer): Level from which on created sections are subsections.
 * __subsubSectionLevel__ (integer): Level from which on created sections are subsubsections.
 
-For more information on `elearn.js` sections check the 
-[atom-elearnjs wiki](https://github.com/elb-min-uhh/atom-elearnjs/wiki/Syntax-Extensions#sections).
+For more information on `elearn.js` sections check the
+[Syntax Extensions Wiki](https://github.com/elb-min-uhh/markdown-elearnjs/wiki/Syntax-Extensions#sections).
 
 ### PDF Converter Settings
 
@@ -144,9 +144,9 @@ var options = {
 ```
 
 * __newPageOnSection__ (boolean): Whether to insert a page break before every section or not.
-* __contentZoom__ (float): Zoom factor for the HTML rendering. (e.g. 1.5 will display everything 
+* __contentZoom__ (float): Zoom factor for the HTML rendering. (e.g. 1.5 will display everything
 50% larger, if possible)
-* __customHeader__/__customFooter__ (string): 
+* __customHeader__/__customFooter__ (string):
     * Each can be set to html based on `headerTemplate` and `footerTemplate` as described in https://pptr.dev/#?product=Puppeteer&version=v1.8.0&show=api-pagepdfoptions
     * You can change the style by adding a `style` attribute
     * Example below
@@ -186,7 +186,7 @@ This will create headers or footers like `9/18/2018 - 7`.
 
 ## Conversion Options
 
-Conversion options can be used in every conversion function: 
+Conversion options can be used in every conversion function:
 
 ```js
 htmlConverter.toHtml(markdown, options);
@@ -195,7 +195,7 @@ pdfConverter.toFile(markdown, file, rootPath, options, forceOverwrite);
 pdfConverter.toBuffer(markdown, rootPath, options, forceOverwrite);
 ```
 
-These options tend to be different for every file converted, which is why they have 
+These options tend to be different for every file converted, which is why they have
 to be given as parameter for every conversion.
 
 ### General Options
@@ -215,16 +215,16 @@ var options = {
 };
 ```
 
-* __bodyOnly__ (boolean): Will return only the basic conversion of the markdown file. 
-There is no correct `<html>` or `<body>` surrounding it. Should not be used for actual saving. 
-Might be useful if you want to scan the output for extensions 
+* __bodyOnly__ (boolean): Will return only the basic conversion of the markdown file.
+There is no correct `<html>` or `<body>` surrounding it. Should not be used for actual saving.
+Might be useful if you want to scan the output for extensions
 (`MarkdownElearnJS.ExtensionManager.scanForQuiz(html)`, ...)
-* __language__ (string) ["en", "de"]: Will include the `elearn.js` language selection in the 
+* __language__ (string) ["en", "de"]: Will include the `elearn.js` language selection in the
 `<head>` of the Html.
-* __automaticExtensionDetection__ (bool): Whether to automatically scan for extensions or not. 
+* __automaticExtensionDetection__ (bool): Whether to automatically scan for extensions or not.
 Might be overwritten by explicit `includeXY` below.
 * __removeComments__ (bool): Whether to automatically remove all Html comments (`<!-- ... -->`) in the output or not.
-* __includeQuiz__/__includeElearnVideo__/__includeClickImage__/__includeTimeSlider__ (boolean): 
+* __includeQuiz__/__includeElearnVideo__/__includeClickImage__/__includeTimeSlider__ (boolean):
 Whether to include the specific extension or not.
 
 ### HTML Conversion Options
@@ -238,7 +238,7 @@ var options = {
 };
 ```
 
-By default `toFile` will only export the actual _.html_ file. 
+By default `toFile` will only export the actual _.html_ file.
 
 If you want to export the necessary _elearn.js_ assets set `exportAssets: true`. This way the basic assets and all included extensions will be exported to a `assets` folder next to the output file.
 
@@ -254,4 +254,5 @@ var options = {
 };
 ```
 
-For more information on why to use a render delay check the [atom-elearnjs wiki](https://github.com/elb-min-uhh/atom-elearnjs/wiki/Settings#pdf) for _Delay of HTML rendering_.
+A render delay is the time to wait between loading the Html page and rendering it to a pdf file.
+This might be useful for scripts triggered after the initial loading.

@@ -22,3 +22,4 @@ Also check out the repository's _README_.
 
 * [General Information](General-Information) - general and administrative information
 * [Architecture](Architecture) - what components are there and what do they do?
+* [Setup](Setup) - information on the IDE and used packages/plug-ins

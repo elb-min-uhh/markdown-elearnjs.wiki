@@ -21,3 +21,24 @@ Also `node.js v10.5.0` or greater was set up with the following global packages:
 * (optional) `npm-check-updates` used for automated dependency updates
 
 Other packages necessary are contained in the `package.json`.
+
+## Publishing
+
+Publishing versions of the package is done using basic `npm` functions
+`npm version` and `npm publish`.
+
+## Continuous Integration
+
+The continuous integration server is a private Raspberry Pi 3 Model b using
+Jenkins. Jenkins was configured to react on GitHub Webhooks to automatically
+build and test new commits on the `master`, `develop` or on Pull-Request
+branches.
+Additionally Jenkins uses the Pipeline plugin to do the steps described in the
+`Jenkinsfile`.
+
+### Raspberry Pi Specifics
+
+Since `Puppeteer` does not provide a `chromium` build for arm architectures,
+the Raspbian Chromium-Browser is used. Thus the tests include specific
+alternatives for a not found bundled version by using `chrome` or
+`chromium-browser` as `executablePath` values.

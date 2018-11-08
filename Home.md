@@ -18,3 +18,7 @@ Also check out the repository's _README_.
 * [Export Assets](Export-Assets)
 * [Extract Linked Files](Extract-Linked-Files)
 
+## Contributing - Technical Information
+
+* [General Information](General-Information) - general and administrative information
+* [Architecture](Architecture) - what components are there and what do they do?

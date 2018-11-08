@@ -35,6 +35,9 @@ build and test new commits on the `master`, `develop` or on Pull-Request
 branches.
 Additionally Jenkins uses the Pipeline plugin to do the steps described in the
 `Jenkinsfile`.
+Also a specific *badge generation API* was developed to generate the npm
+version, test result and test coverage badges in the README. This is closed
+source and hard coded to point to certain URLs.
 
 ### Raspberry Pi Specifics
 

@@ -17,7 +17,7 @@ Also check out the repository's _README_.
 * [Extension Detection](Extension-Detection)
 * [Export Assets](Export-Assets)
 * [Extract Linked Files](Extract-Linked-Files)
-* [Documentation](https://westarne.de/jenkins/job/markdown-elearnjs/job/master/Documentation/) - the generated class and method documentation of the latest build (from master)
+* [Documentation](https://westarne.de/jenkins/job/markdown-elearnjs/job/master/Documentation/index.html) - the generated class and method documentation of the latest build (from master)
 
 ## Contributing - Technical Information
 

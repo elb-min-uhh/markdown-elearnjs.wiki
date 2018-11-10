@@ -24,3 +24,4 @@ Also check out the repository's _README_.
 * [Architecture](Architecture) - what components are there and what do they do?
 * [Tests](Tests) - what is tested and how?
 * [Setup](Setup) - information on the IDE and used packages/plug-ins
+* [Documentation](https://westarne.de/jenkins/job/markdown-elearnjs/job/master/Documentation/) - the generated class and method documentation of the latest build (from master)

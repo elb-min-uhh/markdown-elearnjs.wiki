@@ -91,7 +91,7 @@ Example:
 If you have a block in your Markdown code you do not want to be converted you
 have the option to wrap it in a `<div>` or `<p>`. But if you do not want to
 do that, you can also deactivate Markdown conversion for this block using
-the comments `<!--markdown-disable-->` and `<!--markdown-enable-->`:
+the comments `<!--markdown-disable-->` and `<!--markdown-enable-->` (since v1.7.2):
 
 ```markdown
 <!--markdown-disable-->

@@ -71,10 +71,14 @@ You can check the
 [Showdown.js documentation](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax#handling-html-in-markdown-documents)
 for further information.
 
-### Prevent markdown conversion - Unwanted Behavior (e.g. MathJax)
+### Prevent Markdown Conversion - Unwanted Behavior (e.g. MathJax)
 
 Here methods are described to prevent markdown conversion in specific
 situations.
+
+Besides the methods described here, check the
+(Syntax Extensions Wiki)[https://github.com/elb-min-uhh/markdown-elearnjs/wiki/Syntax-Extensions#unconverted-blocks]
+as it contains a section about prevented Markdown conversion in whole blocks.
 
 Do not be irritated if the _fixes_ will display on GitHub in a different way.
 Markdown converters tend to have different outputs. This fixes are specifically

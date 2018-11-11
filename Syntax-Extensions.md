@@ -86,6 +86,39 @@ Example:
 
     ## My section <!--desc Has a _description_ with <br /> line breaks.-->
 
+### Unconverted Blocks
+
+If you have a block in your Markdown code you do not want to be converted you
+have the option to wrap it in a `<div>` or `<p>`. But if you do not want to
+do that, you can also deactivate Markdown conversion for this block using
+the comments `<!--markdown-disable-->` and `<!--markdown-enable-->`:
+
+```markdown
+<!--markdown-disable-->
+This is a block in which no markdown should be processed.
+It can contain $formulas__with$ anything $markdown *would__convert*$.
+<!--markdown-enable-->
+```
+
+Converts to:
+
+```html
+This is a block in which no markdown should be processed.
+It can contain $formulas__with$ anything $markdown *would__convert*$.
+```
+
+#### Wrapping
+
+Otherwise you can wrap the block in HTML. This might not work with inline code.
+The following block will not be changed in any way.
+
+```markdown
+<p>
+This is a block in which no markdown should be processed.
+It can contain $formulas__with$ anything $markdown *would__convert*$.
+</p>
+```
+
 ### Hidden Comments
 
 Html comments are by default kept in the output. So whenever you write a comment

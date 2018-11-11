@@ -77,7 +77,7 @@ Here methods are described to prevent markdown conversion in specific
 situations.
 
 Besides the methods described here, check the
-(Syntax Extensions Wiki)[https://github.com/elb-min-uhh/markdown-elearnjs/wiki/Syntax-Extensions#unconverted-blocks]
+[Syntax Extensions Wiki](https://github.com/elb-min-uhh/markdown-elearnjs/wiki/Syntax-Extensions#unconverted-blocks)
 as it contains a section about prevented Markdown conversion in whole blocks.
 
 Do not be irritated if the _fixes_ will display on GitHub in a different way.

@@ -107,6 +107,8 @@ This is a block in which no markdown should be processed.
 It can contain $formulas__with$ anything $markdown *would__convert*$.
 ```
 
+Please note the missing `<p>`. This might lead to unexpected results.
+
 #### Wrapping
 
 Otherwise you can wrap the block in HTML. This might not work with inline code.

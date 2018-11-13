@@ -45,3 +45,18 @@ Since `Puppeteer` does not provide a `chromium` build for arm architectures,
 the Raspbian Chromium-Browser is used. Thus the tests include specific
 alternatives for a not found bundled version by using `chrome` or
 `chromium-browser` as `executablePath` values.
+
+### Jenkins Setup
+
+Jenkins was installed from a stable release repository. It was configured with
+following Plug-Ins (not sure if complete or everything still necessary):
+* [Email Extension Plugin](https://wiki.jenkins.io/display/JENKINS/Email-ext+plugin) - sending emails about Build Status to the committing user (and maybe additional static people)
+* [embeddable-build-status](https://wiki.jenkins-ci.org/display/JENKINS/Embeddable+Build+Status+Plugin) - embeddable build status for the package README
+* [GitHub plugin](http://wiki.jenkins-ci.org/display/JENKINS/Github+Plugin)
+* [GitHub Api Plugin](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+API+Plugin)
+* [HTML Publisher plugin](http://wiki.jenkins-ci.org/display/JENKINS/HTML+Publisher+Plugin) - publish coverage and Typedoc
+* [Pipeline](https://wiki.jenkins-ci.org/display/JENKINS/Pipeline+Plugin) - Pipeline support, build information from `Jenkinsfile`
+* [Pipeline: GitHub](https://wiki.jenkins.io/display/JENKINS/Pipeline+Github+Plugin)
+* [Role-based Authorization Strategy](https://wiki.jenkins.io/display/JENKINS/Role+Strategy+Plugin) - used to make only specific parts readable, if not logged in
+* [Simple Theme Plugin](http://wiki.jenkins-ci.org/display/JENKINS/Simple+Theme+Plugin) - theme Jenkins
+* [ThinBackup](https://wiki.jenkins-ci.org/display/JENKINS/thinBackup) - automated backups

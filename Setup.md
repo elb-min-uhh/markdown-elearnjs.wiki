@@ -48,7 +48,13 @@ alternatives for a not found bundled version by using `chrome` or
 
 ### Jenkins Setup
 
-Jenkins was installed from a stable release repository. It was configured with
+Jenkins was installed from a stable release repository. 
+The job is a GitHub Repository (Multibranch Pipeline) job. It was setup to only 
+run on `master`/`develop` as well as all pull requests from origin and pull requests
+from forks only for `users with Admin or Write permission`. Also the repository is
+wiped out and cloned everytime, to make sure old files are gone.
+
+It was configured with
 following Plug-Ins (not sure if complete or everything still necessary):
 * [Email Extension Plugin](https://wiki.jenkins.io/display/JENKINS/Email-ext+plugin) - sending emails about Build Status to the committing user (and maybe additional static people)
 * [embeddable-build-status](https://wiki.jenkins-ci.org/display/JENKINS/Embeddable+Build+Status+Plugin) - embeddable build status for the package README

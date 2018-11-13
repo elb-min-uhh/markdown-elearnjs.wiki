@@ -19,3 +19,16 @@ and `timeslider.js`.
 
 You should always run tests after updating the dependencies or bundled
 `elearn.js` versions. Check the [Tests Wiki](Tests)
+
+## Updating Workflow
+
+So the expected workflow is:
+
+1. Update `elearn.js` or one of the bundled extensions
+2. Update `elearn.js` in `markdown-elearnjs` using `./scripts/update_assets.sh`
+(with additional parameters if necessary)
+3. Commit updated version
+4. Publish updated version (`npm version patch`, `npm publish`, `git push`, `git push --tags`)
+5. Update `atom-elearnjs` and `vsc-elearnjs` dependencies so `markdown-elearnjs` is updated.
+This can be done for example using `ncu -a --packageFile PATH/TO/package.json` (check [Setup](Setup#setup))
+6. Publish updated versions, check corresponding Wikis on how to do so

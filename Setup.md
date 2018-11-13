@@ -66,3 +66,5 @@ following Plug-Ins (not sure if complete or everything still necessary):
 * [Role-based Authorization Strategy](https://wiki.jenkins.io/display/JENKINS/Role+Strategy+Plugin) - used to make only specific parts readable, if not logged in
 * [Simple Theme Plugin](http://wiki.jenkins-ci.org/display/JENKINS/Simple+Theme+Plugin) - theme Jenkins
 * [ThinBackup](https://wiki.jenkins-ci.org/display/JENKINS/thinBackup) - automated backups
+
+Some of these are explicitly used in the `Jenkinsfile`.

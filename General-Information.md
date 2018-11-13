@@ -6,7 +6,8 @@ here.
 ## Dependencies and elearn.js bundling
 
 Besides the `elearn.js` all dependencies are defined in the `package.json`
-and should be updated regularly.
+and should be updated regularly. This can be done for example using 
+`ncu -a --packageFile PATH/TO/package.json` (check [Setup](Setup#setup)).
 
 The `elearn.js` and its extensions are statically bundled. They can be
 automatically updated by using the `update_assets.sh` script but this script
@@ -18,7 +19,7 @@ the branch `development` will automatically selected for `clickimage.js`
 and `timeslider.js`.
 
 You should always run tests after updating the dependencies or bundled
-`elearn.js` versions. Check the [Tests Wiki](Tests)
+`elearn.js` versions. Check the [Tests Wiki](Tests).
 
 ## Updating Workflow
 
